@@ -95,6 +95,7 @@ p { margin: 0; }
 
 /* 3 ステップ */
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px; }
+@media (min-width: 821px) { .steps.pairs { grid-template-columns: repeat(2, 1fr); } }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 20px; padding: 24px; }
 .step-no { font-family: var(--serif); color: var(--lamp); font-size: 34px; line-height: 1; }
 .card h3 { font-size: 18px; margin: 14px 0 4px; font-weight: 600; }
